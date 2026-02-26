@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playbook-P-INT-T2-S1.5</title>
+    <title>Playbook-P-INT-S1</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <header>
-        <h1><span class="book-icon">💡</span> <strong>Playbook: Proyecto Integrador T2 - Sesión 1.5</strong></h1>
+        <h1><span class="book-icon">💡</span> <strong>Playbook: Proyecto Integrador  - Sesión 1</strong></h1>
         <div class="header-widgets">
             <div class="timer-container">
                 <span id="global-timer">⏱️ 40:00</span>
@@ -28,7 +27,6 @@
             </div>
         </div>
     </header>
-
     <div class="main-container">
         <aside class="activity-list">
             <h2>Actividades</h2>
@@ -38,338 +36,274 @@
                 <li><a href="#activity-2">2</a></li>
                 <li><a href="#activity-3">3</a></li>
                 <li><a href="#activity-4">4</a></li>
-                <li><a href="#activity-5">5</a></li>
             </ul>
         </aside>
-
         <main class="content">
             <div class="progress-bar">
                 <div class="progress"></div>
             </div>
-
             <!-- ACTIVIDAD 0: DE UN VISTAZO -->
             <div class="activity-card" id="activity-0">
                 <h2><span class="book-icon">📝</span> De un Vistazo: Comando Central</h2>
-                <p class="overview-subtitle">Sesión "Booster": Stress Test y Manejo de Errores para el Sistema Robótico.</p>
+                <p class="overview-subtitle">De la Fricción al Flujo: Diseñando el Esqueleto de una Agencia de IA.</p>
                 
                 <div class="command-section">
                     <h3>🎯 Objetivo de Aprendizaje</h3>
                     <div class="objective-box">
-                        <p><strong>Los estudiantes podrán:</strong> Identificar posibles puntos de fallo en sus "System Blueprints" (Stress Test) y diseñar lógica de programación (Manejo de Errores) para que el robot reaccione ante imprevistos.</p>
+                        <p><strong>Los estudiantes podrán:</strong> Identificar una fricción humana real y diseñar un flujo de trabajo detallado (Workflow) que integre orquestación de IA y automatización estratégica para resolverla.</p>
                     </div>
                 </div>
-
                 <div class="command-section xolo-prompt">
                     <h3>🤖 Prompt de Referencia para XOLO (Solo para Maestro)</h3>
                     <div class="prompt-box">
                         <div class="prompt-header">
-                            <span class="prompt-label">⚠️ NOTA: XOLO actúa como Ingeniero de Fiabilidad automáticamente. Usar solo en emergencia:</span>
+                            <span class="prompt-label">⚠️ NOTA: XOLO actúa como Senior Systems Architect automáticamente. Usar solo en emergencia:</span>
                             <button class="copy-btn" onclick="copyPrompt('main-prompt')">
                                 <i class="fas fa-copy"></i> Copiar
                             </button>
                         </div>
-                        <pre id="main-prompt">Actúa como Ingeniero de Fiabilidad experto en robótica. Revisa los pasos de mi robot (Cutebot + AI Lens) y ayúdame a identificar posibles fallos (Red Team) y cómo programar la solución (ej: timeouts, alertas sonoras, reintentos). Sé crítico pero constructivo.</pre>
+                        <pre id="main-prompt">Actúa como Senior Systems Architect. Ayuda a los alumnos a deconstruir un proceso humano en pasos lógicos, identificando dónde la IA puede aportar valor real mediante Prompt Engineering avanzado (CoT/RCTFA) y dónde se necesita supervisión humana (Human-in-the-loop). Revisa su 'Walking Skeleton' y cuestiona la viabilidad técnica de sus disparadores (triggers) y acciones.</pre>
                     </div>
                 </div>
-
                 <div class="command-section">
                     <h3>⚡ Puntos Esenciales de la Misión</h3>
                     <div class="essentials-grid">
                         <div class="essential-card">
-                            <div class="essential-icon">🛡️</div>
+                            <div class="essential-icon">🎓</div>
                             <h4>Concepto Clave</h4>
-                            <p>Planificación de Fallos (Error Handling): Diseñar para cuando las cosas salen mal, no solo para el éxito.</p>
+                            <p>Deconstrucción de Procesos: Dividir una fricción compleja en pasos lógicos para su automatización y orquestación.</p>
                         </div>
                         <div class="essential-card">
                             <div class="essential-icon">🔧</div>
                             <h4>Habilidad Técnica</h4>
-                            <p>Lógica condicional para excepciones (If error -> Then recover).</p>
+                            <p>Arquitectura de Sistemas: Definición de lógica Trigger -> Orquestación IA -> Acción.</p>
                         </div>
                         <div class="essential-card">
                             <div class="essential-icon">🚩</div>
-                            <h4>Dinámica: Red Team</h4>
-                            <p>Simular el "Equipo Rojo" para atacar los propios planos y encontrar debilidades.</p>
+                            <h4>Táctica: Walking Skeleton</h4>
+                            <p>Diseñar el esqueleto mínimo viable de un flujo de trabajo inteligente y funcional.</p>
                         </div>
                         <div class="essential-card">
                             <div class="essential-icon">💬</div>
                             <h4>Interacción con XOLO</h4>
-                            <p>XOLO actúa como "Consultor de Fiabilidad". Cuestiona los planos de los alumnos para hacerlos robustos.</p>
+                            <p>XOLO actúa como "Consultor de Sistemas". Valida la lógica de arquitectura y sugiere modelos de IA adecuados.</p>
                         </div>
                     </div>
                 </div>
-
                 <div class="command-section">
                     <h3>📦 Checklist de Materiales</h3>
                     <div class="materials-checklist">
-                        <label><input type="checkbox"> Proyector/pantalla + presentación (Diapositivas 1-5)</label>
-                        <label><input type="checkbox"> Internet estable + Gnius Space con XOLO activo</label>
-                        <label><input type="checkbox"> "System Blueprints" de la Sesión 1 (Digital o Impreso)</label>
-                        <label><input type="checkbox"> Plantillas actualizadas "Manejo de Errores"</label>
+                        <label><input type="checkbox"> Proyector/pantalla + presentación (Diapositivas 1-6)</label>
+                        <label><input type="checkbox"> Acceso a Gnius Space con XOLO activo</label>
+                        <label><input type="checkbox"> Formato "Switch Timeline" (Digital o Impreso)</label>
+                        <label><input type="checkbox"> Plantilla de "Walking Skeleton" para arquitectura de agentes</label>
+                        <label><input type="checkbox"> Herramientas de diagramación (Lucidchart, Miro o papel)</label>
                     </div>
                 </div>
-
                 <div class="command-section">
                     <h3>🗓️ Secuencia de la Misión (40 min)</h3>
                     <div class="timeline">
                         <div class="timeline-item">
                             <div class="timeline-dot">1</div>
                             <div class="timeline-content">
-                                <strong>Intro: Plan Ideal vs Realista</strong>
+                                <strong>Briefing: Bienvenidos a The AI Agency</strong>
                                 <span class="time-badge">5 min</span>
-                                <p>Introducción al diseño robusto y mentalidad de ingeniero.</p>
+                                <p>Introducción al rol de arquitectos de soluciones basadas en IA.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">2</div>
                             <div class="timeline-content">
-                                <strong>Simulacro Red Team (Con XOLO)</strong>
-                                <span class="time-badge">15 min</span>
-                                <p>XOLO cuestiona los diseños: "¿Qué pasa si...?"</p>
+                                <strong>Táctica 1: Switch Timeline</strong>
+                                <span class="time-badge">12 min</span>
+                                <p>Mapear el proceso actual, ineficiencias y cuellos de botella técnicos.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">3</div>
                             <div class="timeline-content">
-                                <strong>Brain Spark: Blueprint Robusto</strong>
-                                <span class="time-badge">15 min</span>
-                                <p>Documentar las soluciones y planes de contingencia.</p>
+                                <strong>Táctica 2: Walking Skeleton (Con XOLO)</strong>
+                                <span class="time-badge">18 min</span>
+                                <p>Diseñar el flujo inteligente definiendo disparadores, prompts y salidas.</p>
                             </div>
                         </div>
                         <div class="timeline-item">
                             <div class="timeline-dot">4</div>
                             <div class="timeline-content">
-                                <strong>Gnius STORM - Cierre</strong>
-                                <span class="time-badge">3 min</span>
-                                <p>Reflexión sobre la fiabilidad del sistema.</p>
-                            </div>
-                        </div>
-                        <div class="timeline-item">
-                            <div class="timeline-dot">5</div>
-                            <div class="timeline-content">
-                                <strong>Guardado de Planos</strong>
-                                <span class="time-badge">2 min</span>
-                                <p>Asegurar entregables para la fase de construcción.</p>
+                                <strong>Cierre: El Blueprint Final</strong>
+                                <span class="time-badge">5 min</span>
+                                <p>Validación del diagrama y selección del stack tecnológico (herramientas/LLMs).</p>
                             </div>
                         </div>
                     </div>
                 </div>
-
                 <div class="command-section">
                     <h3>🚨 Resolución Rápida de Problemas</h3>
                     <div class="troubleshooting-list">
                         <ul>
-                            <li><strong>Si XOLO no sugiere fallos:</strong> Pide al alumno ser más específico: "Xolo, mi robot debe agarrar un cubo, ¿qué puede fallar?".</li>
-                            <li><strong>Si los alumnos se frustran con los fallos:</strong> Reenmarca el problema: "Mejor encontrar el error hoy en papel que mañana en el robot".</li>
+                            <li><strong>Si los alumnos no encuentran una fricción:</strong> Sugiere problemas de escalabilidad: gestión masiva de datos, personalización de contenidos o análisis de sentimientos en tiempo real.</li>
+                            <li><strong>Si el flujo es demasiado complejo:</strong> Aplica el "Walking Skeleton": "¿Cuál es la ruta crítica de datos indispensable para resolver el problema?".</li>
+                            <li><strong>Si XOLO se bloquea con la lógica:</strong> Pide a XOLO que analice la arquitectura bajo el framework ReAct (Reasoning and Acting).</li>
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <!-- ACTIVIDAD 1: INTRO A LA MISIÓN -->
+            <!-- ACTIVIDAD 1: BRIEFING -->
             <div class="activity-card" id="activity-1">
                 <div class="activity-header">
-                    <h2>🚀 Actividad 1: Intro - Del Plan Ideal al Realista</h2>
+                    <h2>🚀 Actividad 1: Briefing - Bienvenidos a The AI Agency</h2>
                     <div class="activity-timer">
                         <span class="activity-duration">⏱️ 5:00</span>
                         <button class="timer-start-btn" data-duration="300">Iniciar</button>
                     </div>
                 </div>
-
                 <div class="roles-section">
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Explicar que hoy es una sesión "Booster".</li>
-                            <li>Diferenciar entre "Camino Feliz" (todo sale bien) y "Mundo Real" (fallos).</li>
-                            <li>Proyectar Diapositiva 1.</li>
+                            <li>Presentar el ecosistema de "The AI Agency".</li>
+                            <li>Establecer la mentalidad de Vibe Coding: enfocarse en la arquitectura y dirección de la IA.</li>
+                            <li>Proyectar Diapositiva 1 y 2.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
                         <h4>🤖 Rol de XOLO</h4>
-                        <p class="xolo-status">✅ XOLO LISTO</p>
+                        <p class="xolo-status">⏸️ XOLO EN ESPERA</p>
                         <ul>
-                            <li>Preparado con su rol de Ingeniero de Fiabilidad.</li>
-                            <li>Conoce el contexto de los proyectos de los alumnos.</li>
+                            <li>Preparado para validar flujos lógicos de automatización.</li>
                         </ul>
                     </div>
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Revisar su Blueprint de la sesión anterior.</li>
-                            <li>Entender que hoy "atacarán" su propio diseño.</li>
+                            <li>Adoptar el rol de Senior Systems Architect.</li>
+                            <li>Entender la misión: diseñar sistemas que utilicen IA para eliminar la fricción operativa.</li>
                         </ul>
                     </div>
                 </div>
-
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva 1: Objetivos</h4>
+                    <h4>📊 Diapositiva 1 y 2: La Misión</h4>
                     <div class="slide-content">
-                        <p><strong>🎯 Misión de Hoy:</strong></p>
-                        <p class="highlight-text">Convertir un plan "optimista" en un plan "a prueba de balas".</p>
-                        <p><strong>¿Por qué?</strong> Porque en la robótica real, los sensores fallan, la luz cambia y las baterías se agotan. ¡Debemos estar listos!</p>
+                        <p><strong>🏢 ¡Bienvenidos a The AI Agency!</strong></p>
+                        <p class="highlight-text">Su tarea: Deconstruir un proceso ineficiente y rediseñarlo como un sistema automatizado e inteligente.</p>
+                        <p><strong>Entregable de hoy:</strong> Blueprint de Arquitectura (Workflow Inteligente).</p>
                     </div>
                 </div>
             </div>
 
-            <!-- ACTIVIDAD 2: SIMULACRO RED TEAM -->
+            <!-- ACTIVIDAD 2: SWITCH TIMELINE -->
             <div class="activity-card" id="activity-2">
                 <div class="activity-header">
-                    <h2>🧠 Actividad 2: Simulacro 'Red Team' con XOLO</h2>
+                    <h2>🧠 Actividad 2: Táctica 1 - Switch Timeline</h2>
                     <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 15:00</span>
-                        <button class="timer-start-btn" data-duration="900">Iniciar</button>
+                        <span class="activity-duration">⏱️ 12:00</span>
+                        <button class="timer-start-btn" data-duration="720">Iniciar</button>
                     </div>
                 </div>
-
                 <div class="roles-section">
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Indicar: "Abran el chat con XOLO. Díganle una acción de su robot y dejen que él encuentre los problemas".</li>
-                            <li>Monitorear que los alumnos no ignoren los fallos sugeridos.</li>
+                            <li>Explicar "Switch Timeline": analizar el flujo de trabajo manual para identificar oportunidades de IA.</li>
+                            <li>Guiar a los alumnos en la detección de "fricción cognitiva" y tareas repetitivas.</li>
+                            <li>Proyectar Diapositiva 3.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
                         <h4>🤖 Rol de XOLO</h4>
-                        <p class="xolo-status">🔥 MODO RED TEAM</p>
-                        <ul>
-                            <li>Cuestiona activamente: "¿Y si la cámara no ve el color?", "¿Y si el servo se atasca?".</li>
-                            <li>Sugiere soluciones técnicas: Timeouts, reintentos, señales de alerta.</li>
-                        </ul>
+                        <p class="xolo-status">⏸️ XOLO EN ESPERA</p>
                     </div>
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Interactuar con XOLO describiendo pasos de su robot.</li>
-                            <li>Responder a los "¿Qué pasa si...?" de la IA.</li>
-                            <li>Anotar los posibles fallos descubiertos.</li>
+                            <li>Mapear el flujo de datos actual del proceso elegido.</li>
+                            <li>Identificar puntos críticos donde la IA puede actuar (ej. extracción de datos, toma de decisiones, generación de contenido).</li>
                         </ul>
                     </div>
                 </div>
-
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva 2 y 3: Red Team</h4>
+                    <h4>📊 Diapositiva 3: Switch Timeline</h4>
                     <div class="slide-content">
-                        <p><strong>💬 Reto con XOLO:</strong></p>
-                        <div class="prompt-box">
-                            <pre>Dile a XOLO: "Mi robot tiene que [acción]. ¿Qué podría salir mal?"</pre>
-                        </div>
-                        <p class="highlight-text" style="margin-top: 1rem;">🔍 Ejemplo: "Mi brazo agarra el cubo." -> 🤖 Xolo: "¿Qué pasa si el cubo está muy lejos? ¿Debe el robot avanzar o rendirse?"</p>
+                        <p><strong>🔍 Auditoría de Procesos:</strong></p>
+                        <ul>
+                            <li>Input: ¿Qué información inicia el proceso?</li>
+                            <li>Fricción: ¿Dónde se estanca el flujo por intervención humana lenta?</li>
+                            <li>Oportunidad: ¿Qué parte puede resolver un LLM con el prompt adecuado?</li>
+                        </ul>
+                        <p class="highlight-text">"La automatización sin análisis es solo ineficiencia acelerada."</p>
                     </div>
                 </div>
-
                 <div class="optional-script">
                     <button class="collapsible-button">📖 Ver guion detallado</button>
                     <div class="collapsible-content">
-                        <p class="dialogue assistant">"Es hora del ataque. XOLO será su 'Red Team'. Abran el chat y cuéntenle qué debe hacer su robot. Él va a intentar encontrar huecos en su lógica. No se asusten, ¡es mejor que XOLO encuentre el error hoy en la pantalla, a que el robot falle mañana en la competencia!"</p>
+                        <p class="dialogue assistant">"Para ser arquitectos de IA, primero debemos ser detectives de ineficiencias. Dibujen la línea de vida de su proceso. ¿En qué paso exacto el flujo se detiene porque un humano tiene que procesar datos aburridos? Marquen ese punto, porque ahí es donde diseñaremos nuestra intervención de inteligencia aumentada."</p>
                     </div>
                 </div>
             </div>
 
-            <!-- ACTIVIDAD 3: BRAIN SPARK - BLUEPRINT ROBUSTO -->
+            <!-- ACTIVIDAD 3: WALKING SKELETON -->
             <div class="activity-card" id="activity-3">
                 <div class="activity-header">
-                    <h2>💡 Actividad 3: Brain Spark - El Blueprint Robusto</h2>
+                    <h2>💡 Actividad 3: Táctica 2 - Walking Skeleton (Con XOLO)</h2>
                     <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 15:00</span>
-                        <button class="timer-start-btn" data-duration="900">Iniciar</button>
+                        <span class="activity-duration">⏱️ 18:00</span>
+                        <button class="timer-start-btn" data-duration="1080">Iniciar</button>
                     </div>
                 </div>
-
                 <div class="roles-section">
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Pedir que llenen la sección "Manejo de Errores" en sus hojas.</li>
-                            <li>Guiar el formato: <strong>Si pasa [Error] -> Entonces hacer [Acción]</strong>.</li>
+                            <li>Introducir el "Walking Skeleton": el flujo lógico mínimo que conecta el trigger con el resultado final.</li>
+                            <li>Supervisar que los alumnos definan claramente los prompts y los "Human-in-the-loop".</li>
+                            <li>Proyectar Diapositiva 4 y 5.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
                         <h4>🤖 Rol de XOLO</h4>
-                        <p class="xolo-status">✅ CONSULTOR TÉCNICO</p>
+                        <p class="xolo-status">✅ SENIOR SYSTEMS ARCHITECT</p>
                         <ul>
-                            <li>Ayuda a redactar la lógica de recuperación.</li>
-                            <li>Ejemplo: "Si sensor < 5cm por 10 seg, entonces retroceder y girar".</li>
+                            <li>Valida si el Trigger es automatizable.</li>
+                            <li>Sugiere técnicas de Prompt Engineering (RCTFA/Chain-of-Thought) para los pasos intermedios.</li>
                         </ul>
                     </div>
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Documentar las soluciones a los fallos encontrados.</li>
-                            <li>Actualizar el Blueprint para que incluya planes de contingencia.</li>
+                            <li>Diseñar el flujo técnico: Trigger -> Modelo IA (Prompt) -> Validación Humana -> Acción Final.</li>
+                            <li>Consultar con XOLO: "Este es mi flujo de agentes, ¿qué técnica de prompting asegura que la salida sea consistente?".</li>
                         </ul>
                     </div>
                 </div>
-
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva 4: Documentación</h4>
+                    <h4>📊 Diapositiva 4 y 5: Walking Skeleton</h4>
                     <div class="slide-content">
-                        <p><strong>📝 Nueva Sección: Manejo de Errores</strong></p>
-                        <ul>
-                            <li><strong>Trigger (Gatillo):</strong> ¿Cuál es el fallo? (Ej. No veo la tarjeta roja).</li>
-                            <li><strong>Acción de Recuperación:</strong> ¿Qué hace el robot? (Ej. Girar 360° buscando, o encender luz roja de error).</li>
-                        </ul>
+                        <p><strong>🏗️ Arquitectura del Flujo:</strong></p>
+                        <div class="prompt-box">
+                            <pre>Ejemplo de Consulta Técnica: "Xolo, quiero automatizar la clasificación de tickets. Mi trigger es una API de Zendesk. ¿Cómo estructuro un prompt RCTFA para que la IA clasifique y priorice sin alucinar?"</pre>
+                        </div>
+                        <p class="highlight-text">Todo sistema robusto requiere disparadores claros y validaciones de salida.</p>
                     </div>
                 </div>
             </div>
 
-            <!-- ACTIVIDAD 4: CIERRE Y REFLEXIÓN -->
+            <!-- ACTIVIDAD 4: CIERRE Y BLUEPRINT -->
             <div class="activity-card" id="activity-4">
                 <div class="activity-header">
-                    <h2>⚡ Actividad 4: Gnius STORM - Cierre</h2>
+                    <h2>✅ Actividad 4: Cierre - El Blueprint Final</h2>
                     <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 3:00</span>
-                        <button class="timer-start-btn" data-duration="180">Iniciar</button>
+                        <span class="activity-duration">⏱️ 5:00</span>
+                        <button class="timer-start-btn" data-duration="300">Iniciar</button>
                     </div>
                 </div>
-
                 <div class="roles-section">
                     <div class="role-card role-teacher">
                         <h4>👨‍🏫 Rol del Maestro</h4>
                         <ul>
-                            <li>Felicitar a los equipos por sus sistemas "Antifragiles".</li>
-                            <li>Reflexión rápida sobre la importancia de prever errores.</li>
-                        </ul>
-                    </div>
-                    <div class="role-card role-student">
-                        <h4>👦 Rol del Alumno</h4>
-                        <ul>
-                            <li>Compartir con otra pareja un fallo crítico que descubrieron y cómo planean solucionarlo.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="slide-reference">
-                    <h4>📊 Diapositiva 5: Think-Pair-Share</h4>
-                    <div class="slide-content tps-structure">
-                        <div class="tps-phase">
-                            <h4>🤔 THINK</h4>
-                            <p>¿Cuál fue el fallo más peligroso que XOLO encontró en mi diseño?</p>
-                        </div>
-                        <div class="tps-phase">
-                            <h4>💬 SHARE</h4>
-                            <p>Cuéntale a tu compañero: "Mi robot iba a fallar si [condición], pero ahora va a [solución]."</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ACTIVIDAD 5: GUARDADO Y EVIDENCIAS -->
-            <div class="activity-card" id="activity-5">
-                <div class="activity-header">
-                    <h2>✅ Actividad 5: Guardado de Planos</h2>
-                    <div class="activity-timer">
-                        <span class="activity-duration">⏱️ 2:00</span>
-                        <button class="timer-start-btn" data-duration="120">Iniciar</button>
-                    </div>
-                </div>
-
-                <div class="roles-section">
-                    <div class="role-card role-teacher">
-                        <h4>👨‍🏫 Rol del Maestro</h4>
-                        <ul>
-                            <li>Asegurar que los Blueprints físicos o digitales estén guardados.</li>
-                            <li>Confirmar que están listos para la fase de construcción (siguiente sesión).</li>
+                            <li>Asegurar que cada equipo tenga un diagrama de flujo técnico coherente.</li>
+                            <li>Reforzar la importancia de la arquitectura antes de la implementación (Vibe Coding).</li>
+                            <li>Proyectar Diapositiva 6.</li>
                         </ul>
                     </div>
                     <div class="role-card role-xolo">
@@ -379,25 +313,28 @@
                     <div class="role-card role-student">
                         <h4>👦 Rol del Alumno</h4>
                         <ul>
-                            <li>Guardar su "Blueprint Robusto".</li>
-                            <li>Cerrar sesión en Gnius Space.</li>
+                            <li>Finalizar el Workflow Blueprint incluyendo el stack técnico propuesto (ej. Make.com, OpenAI API, Python).</li>
+                            <li>Definir el entregable: Captura de la lógica del flujo y estructura del prompt principal.</li>
+                            <li>Guardar el progreso en el repositorio del proyecto.</li>
                         </ul>
                     </div>
                 </div>
-
                 <div class="slide-reference">
-                    <h4>📊 Diapositiva Final</h4>
-                    <div class="slide-content">
-                        <p><strong>📁 ¡Listos para Construir!</strong></p>
-                        <p class="highlight-text">Hoy diseñaron un sistema inteligente. La próxima clase... ¡le daremos vida!</p>
-                        <p>Guarda bien tu hoja de Manejo de Errores.</p>
+                    <h4>📊 Diapositiva 6: Think-Pair-Share</h4>
+                    <div class="slide-content tps-structure">
+                        <div class="tps-phase">
+                            <h4>🤔 THINK</h4>
+                            <p>¿Qué variable de entrada podría romper mi flujo y cómo puede la IA manejar esa excepción?</p>
+                        </div>
+                        <div class="tps-phase">
+                            <h4>💬 SHARE</h4>
+                            <p>Presenta tu arquitectura a otro equipo: ¿Es escalable su solución?</p>
+                        </div>
                     </div>
                 </div>
             </div>
-
         </main>
     </div>
-
     <script src="script.js"></script>
 </body>
 </html>
